@@ -1,1 +1,1 @@
-FROM latest/n8nlatest
+FROM n8nio/n8n:latest
